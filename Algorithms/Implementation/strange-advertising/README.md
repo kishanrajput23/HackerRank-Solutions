@@ -2,7 +2,7 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
@@ -45,3 +45,15 @@ A single integer, $n$, the day number.
 **Constraints:**
 
 - $1 \le n \le 50$
+
+**Sample Input:**
+
+```
+3
+```
+
+**Sample Output:**
+
+```
+9
+```

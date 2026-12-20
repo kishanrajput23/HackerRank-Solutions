@@ -2,115 +2,101 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Sorting  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p><strong>About Tutorial Challenges</strong> <br>
-Many of the challenges on HackerRank are difficult and assume that you already know the relevant algorithms. These tutorial challenges are different. They break down algorithmic concepts into smaller challenges so that you can learn the algorithm by solving them.  They are intended for those who already know some programming, however. You could be a student majoring in computer science, a self-taught programmer, or an experienced developer who wants an active algorithms review.  Here's a great place to learn by doing!</p>
+**About Tutorial Challenges**  
+Many of the challenges on HackerRank are difficult and assume that you already know the relevant algorithms. These tutorial challenges are different. They break down algorithmic concepts into smaller challenges so that you can learn the algorithm by solving them.  They are intended for those who already know some programming, however. You could be a student majoring in computer science, a self-taught programmer, or an experienced developer who wants an active algorithms review.  Here's a great place to learn by doing!
 
-<p>The first series of challenges covers sorting. They are listed below:</p>
+The first series of challenges covers sorting. They are listed below:
 
-<p><strong>Tutorial Challenges - Sorting</strong>  </p>
+**Tutorial Challenges - Sorting**  
 
-<p>Insertion Sort challenges</p>
+Insertion Sort challenges
 
-<ul>
-<li><a href="https://www.hackerrank.com/challenges/insertionsort1">Insertion Sort 1 - Inserting</a></li>
-<li><a href="https://www.hackerrank.com/challenges/insertionsort2">Insertion Sort 2 - Sorting</a></li>
-<li><a href="https://www.hackerrank.com/challenges/correctness-invariant">Correctness and loop invariant</a></li>
-<li><a href="https://www.hackerrank.com/challenges/runningtime">Running Time of Algorithms</a></li>
-</ul>
+- [Insertion Sort 1 - Inserting](https://www.hackerrank.com/challenges/insertionsort1)
+- [Insertion Sort 2 - Sorting](https://www.hackerrank.com/challenges/insertionsort2)
+- [Correctness and loop invariant](https://www.hackerrank.com/challenges/correctness-invariant)
+- [Running Time of Algorithms](https://www.hackerrank.com/challenges/runningtime)
 
-<p>Quicksort challenges</p>
+Quicksort challenges
 
-<ul>
-<li><a href="https://www.hackerrank.com/challenges/quicksort1">Quicksort 1 - Partition</a></li>
-<li><a href="https://www.hackerrank.com/challenges/quicksort2">Quicksort 2 - Sorting</a></li>
-<li><a href="https://www.hackerrank.com/challenges/quicksort3">Quicksort In-place (advanced)</a></li>
-<li><a href="https://www.hackerrank.com/challenges/quicksort4">Running time of Quicksort</a></li>
-</ul>
+- [Quicksort 1 - Partition](https://www.hackerrank.com/challenges/quicksort1)
+- [Quicksort 2 - Sorting](https://www.hackerrank.com/challenges/quicksort2)
+- [Quicksort In-place (advanced)](https://www.hackerrank.com/challenges/quicksort3)
+- [Running time of Quicksort](https://www.hackerrank.com/challenges/quicksort4)
 
-<p>Counting sort challenges</p>
+Counting sort challenges
 
-<ul>
-<li><a href="https://www.hackerrank.com/challenges/countingsort1">Counting Sort 1 - Counting</a></li>
-<li><a href="https://www.hackerrank.com/challenges/countingsort2">Counting Sort 2 - Simple sort</a></li>
-<li><a href="https://www.hackerrank.com/challenges/countingsort3">Counting Sort 3 - Preparing</a></li>
-<li><a href="https://www.hackerrank.com/challenges/countingsort4">Full Counting Sort (advanced)</a></li>
-</ul>
+- [Counting Sort 1 - Counting](https://www.hackerrank.com/challenges/countingsort1)
+- [Counting Sort 2 - Simple sort](https://www.hackerrank.com/challenges/countingsort2)
+- [Counting Sort 3 - Preparing](https://www.hackerrank.com/challenges/countingsort3)
+- [Full Counting Sort (advanced)](https://www.hackerrank.com/challenges/countingsort4)
 
-<p>There will also be some challenges where you'll get to apply what you've learned using the completed algorithms.</p>
+There will also be some challenges where you'll get to apply what you've learned using the completed algorithms.
 
-<p><strong>About the Challenges</strong> <br>
-Each challenge will describe a scenario and you will code a solution. As you progress through the challenges, you will learn some important concepts in algorithms. In each challenge, you will receive input on <a href="http://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29">STDIN</a> and you will need to print the correct output to STDOUT.  </p>
+**About the Challenges**  
+Each challenge will describe a scenario and you will code a solution. As you progress through the challenges, you will learn some important concepts in algorithms. In each challenge, you will receive input on [STDIN](http://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29) and you will need to print the correct output to STDOUT.  
 
-<p>There may be time limits that will force you to make your code efficient.  If you receive a "Terminated due to time out" message when you submit your solution, you'll need to reconsider your method.  If you want to test your code locally, each test case can be downloaded, inputs and expected results, using <em>hackos</em>.  You earn hackos as you solve challenges, and you can spend them on these tests.</p>
+There may be time limits that will force you to make your code efficient.  If you receive a "Terminated due to time out" message when you submit your solution, you'll need to reconsider your method.  If you want to test your code locally, each test case can be downloaded, inputs and expected results, using *hackos*.  You earn hackos as you solve challenges, and you can spend them on these tests.
 
-<p>For many challenges, helper methods (like an array) will be provided for you to process the input into a useful format. You can use these methods to get started with your program, or you can write your own input methods if you want. Your code just needs to print the right output to each test case. </p>
+For many challenges, helper methods (like an array) will be provided for you to process the input into a useful format. You can use these methods to get started with your program, or you can write your own input methods if you want. Your code just needs to print the right output to each test case. 
 
-<p><strong>Sample Challenge</strong> <br>
-This is a simple challenge to get things started. Given a sorted array () and a number (), can you print the index location of  in the array? </p>
+**Sample Challenge**   
+This is a simple challenge to get things started. Given a sorted array ($arr$) and a number ($V$), can you print the index location of $V$ in the array? 
 
-<p><strong>Example</strong>  </p>
+**Example**  
 
-<p> <br>
-   </p>
+$arr = [1,2,3]$   
+$V = 3$   
 
-<p>Return  for a zero-based index array.  </p>
+Return $2$ for a zero-based index array.  
 
-<p><em>If you are going to use the provided code for I/O, this next section is for you.</em></p>
+_If you are going to use the provided code for I/O, this next section is for you._
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the <em>introTutorial</em> function in the editor below.  It must return an integer representing the zero-based index of .  </p>
+Complete the *introTutorial* function in the editor below.  It must return an integer representing the zero-based index of $V$.  
 
-<p>introTutorial has the following parameter(s):</p>
+introTutorial has the following parameter(s):
 
-<ul>
-<li><em>int arr[n]:</em> a sorted array of integers  </li>
-<li><em>int V</em>: an integer to search for  </li>
-</ul>
+- *int arr[n]:* a sorted array of integers  
+- *int V*: an integer to search for  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em> the index of  in   </li>
-</ul>
+- *int:* the index of $V$ in $arr$  
 
-<p><em>The next section describes the input format. You can often skip it, if you are using included methods or code stubs.</em></p>
+_The next section describes the input format. You can often skip it, if you are using included methods or code stubs._
 
-<p><strong>Input Format</strong>  </p>
+**Input Format**  
 
-<p>The first line contains an integer, , a value to search for. <br>
-The next line contains an integer, , the size of .
-The last line contains  space-separated integers, each a value of  where .  </p>
+The first line contains an integer, $V$, a value to search for.  
+The next line contains an integer, $n$, the size of $arr$.
+The last line contains $n$ space-separated integers, each a value of $arr[i]$ where $0 \le i \lt n$.  
 
-<p><em>The next section describes the constraints and ranges of the input. You should check this section to know the range of the input.</em></p>
+_The next section describes the constraints and ranges of the input. You should check this section to know the range of the input._
 
-<p><strong>Constraints</strong>  </p>
+**Constraints**  
 
-<ul>
-<li>   </li>
-<li> </li>
-<li> will occur in  exactly once.</li>
-</ul>
+- $1 \le n \le 1000$   
+- $-1000 \le V \le 1000, V ∈ arr$ 
+- $V$ will occur in $arr$ exactly once.
 
-<p><em>This "sample" shows the first input test case. It is often useful to go through the sample to understand a challenge.</em></p>
+_This "sample" shows the first input test case. It is often useful to go through the sample to understand a challenge._
 
-<p><strong>Sample Input 0</strong>  </p>
+**Sample Input 0**  
 
-<pre><code>STDIN           Function
------           --------
-4               V = 4
-6               arr[] size n = 6 (not passed, see function description parameters)
-1 4 5 7 9 12    arr = [1, 4, 5, 7, 9, 12]
-</code></pre>
+	STDIN			Function
+    -----			--------
+	4				V = 4
+	6				arr[] size n = 6 (not passed, see function description parameters)
+	1 4 5 7 9 12	arr = [1, 4, 5, 7, 9, 12]
 
-<p><strong>Sample Output 0</strong></p>
+**Sample Output 0**
 
-<pre><code>1
-</code></pre>
+	1
 
-<p><strong>Explanation 0</strong> <br>
-. The value  is the  element in the array.  Its index is  since the array indices start from  (see array definition under <em>Input Format</em>).</p></div></div></div>
+**Explanation 0**  
+$V = 4$. The value $4$ is the $2^{nd}$ element in the array.  Its index is $1$ since the array indices start from $0$ (see array definition under *Input Format*).

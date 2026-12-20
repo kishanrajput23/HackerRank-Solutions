@@ -2,66 +2,63 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>HackerLand University has the following grading policy:</p>
+HackerLand University has the following grading policy:
 
-<ul>
-<li>Every student receives a  in the inclusive range from  to .</li>
-<li>Any  less than  is a failing grade. </li>
-</ul>
+* Every student receives a $grade$ in the inclusive range from $0$ to $100$.
+* Any $grade$ less than $40$ is a failing grade. 
 
-<p>Sam is a professor at the university and likes to round each student's  according to these rules:</p>
+Sam is a professor at the university and likes to round each student's $grade$ according to these rules:
 
-<ul>
-<li>If the difference between the  and the next multiple of  is less than , round  up to the next multiple of .</li>
-<li>If the value of  is less than , no rounding occurs as the result will still be a failing grade.</li>
-</ul>
+* If the difference between the $grade$ and the next multiple of $5$ is less than $3$, round $grade$ up to the next multiple of $5$.
+* If the value of $grade$ is less than $38$, no rounding occurs as the result will still be a failing grade.
 
-<p><strong>Examples</strong></p>
+**Examples**
 
-<ul>
-<li> round to  (85 - 84 is less than 3)  </li>
-<li> do not round (result is less than 38)  </li>
-<li> do not round (60 - 57 is 3 or higher)   </li>
-</ul>
+- $grade = 84$ round to $85$ (85 - 84 is less than 3)  
+- $grade = 29$ do not round (result is less than 38)  
+- $grade = 57$ do not round (60 - 57 is 3 or higher)   
 
-<p>Given the initial value of  for each of Sam's  students, write code to automate the rounding process.   </p>
+Given the initial value of $grade$ for each of Sam's $n$ students, write code to automate the rounding process.   
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the function  with the following parameter(s):  </p>
+Complete the function $gradingStudents$ with the following parameter(s):  
 
-<ul>
-<li>: the grades before rounding  </li>
-</ul>
+- $int\ grades[n]$: the grades before rounding  
 
-<p><strong>Returns</strong></p>
+**Returns**
 
-<ul>
-<li>: the grades after rounding</li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains a single integer, , the number of students. <br>
-Each line  of the  subsequent lines contains a single integer, .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li></li>
-<li></li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>4</span>
-<span>73</span>
-<span>67</span>
-<span>38</span>
-<span>33</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span></span><span>75</span>
-<span>67</span>
-<span>40</span>
-<span>33</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p><img src="https://s3.amazonaws.com/hr-challenge-images/0/1484768684-54439977a1-curving2.png" alt="image" title=""></p>
+- $int[n]$: the grades after rounding
 
-<ol>
-<li>Student  received a , and the next multiple of  from  is . Since , the student's grade is rounded to .</li>
-<li>Student  received a , and the next multiple of  from  is . Since , the grade will not be modified and the student's final grade is .</li>
-<li>Student  received a , and the next multiple of  from  is . Since , the student's grade will be rounded to .</li>
-<li>Student  received a grade below , so the grade will not be modified and the student's final grade is .</li>
-</ol></div></div></div>
+**Input Format:**
+
+The first line contains a single integer, $n$, the number of students. 		
+Each line $i$ of the $n$ subsequent lines contains a single integer, $grades[i]$.
+
+**Constraints:**
+
+* $ 1 \le n \le 60 $
+* $ 0 \le grades[i] \le 100 $
+
+**Sample Input 0:**
+
+```
+4
+73
+67
+38
+33
+```
+
+**Sample Output 0:**
+
+```
+75
+67
+40
+33
+```

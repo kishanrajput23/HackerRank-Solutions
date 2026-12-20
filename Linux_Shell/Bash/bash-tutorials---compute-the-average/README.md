@@ -2,40 +2,39 @@
 
 **Domain:** Linux Shell  
 **Subdomain:** Bash  
-**Difficulty:** Medium  
+**Difficulty:** Medium
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Given  integers, compute their average, rounded to three decimal places.  </p>
+Given $N$ integers, compute their average, rounded to three decimal places.  
 
-<p><strong>Input Format</strong> <br>
-The first line contains an integer, . <br>
-Each of the following  lines contains a single integer.  </p>
+**Input Format**  
+The first line contains an integer, $N$.  
+Each of the following $N$ lines contains a single integer.  
 
-<p><strong>Output Format</strong> <br>
-Display the average of the  integers, rounded off to three decimal places.  </p>
+**Output Format**  
+Display the average of the $N$ integers, rounded off to three decimal places.  
 
-<p><strong>Input Constraints</strong> <br>
- <br>
- ( refers to elements of the list of integers for which the average is to be computed)  </p>
+**Input Constraints**  
+$1 \le N \le 500$  
+$-10000 \le x \le 10000$ ($x$ refers to elements of the list of integers for which the average is to be computed)  
 
-<p><strong>Sample Input</strong></p>
+**Sample Input**
+    
+    4
+	1
+	2
+	9
+	8
+    
+**Sample Output**
 
-<pre><code>4
-1
-2
-9
-8
-</code></pre>
+    5.000
 
-<p><strong>Sample Output</strong></p>
 
-<pre><code>5.000
-</code></pre>
+**Explanation**  
+The '4' in the first line indicates that there are four integers whose average is to be computed.
 
-<p><strong>Explanation</strong> <br>
-The '4' in the first line indicates that there are four integers whose average is to be computed.</p>
+The average = (1 + 2 + 9 + 8)/4 = 20/4 = 5.000 (correct to three decimal places).
 
-<p>The average = (1 + 2 + 9 + 8)/4 = 20/4 = 5.000 (correct to three decimal places).</p>
-
-<p>Please include the zeroes even if they are redundant (e.g. 0.000 instead of 0).</p></div></div></div>
+Please include the zeroes even if they are redundant (e.g. 0.000 instead of 0).

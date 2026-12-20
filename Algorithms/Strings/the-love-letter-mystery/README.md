@@ -2,57 +2,73 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>James found a love letter that his friend Harry has written to his girlfriend. James is a prankster, so he decides to meddle with the letter. He changes all the words in the letter into <a href="https://en.wikipedia.org/wiki/Palindrome">palindromes</a>.   </p>
+James found a love letter that his friend Harry has written to his girlfriend. James is a prankster, so he decides to meddle with the letter. He changes all the words in the letter into [palindromes](https://en.wikipedia.org/wiki/Palindrome).   
 
-<p>To do this, he follows two rules:  </p>
+To do this, he follows two rules:  
 
-<ol>
-<li>He can only reduce the value of a letter by , i.e. he can change <em>d</em> to <em>c</em>, but he cannot change <em>c</em> to <em>d</em> or <em>d</em> to <em>b</em>.  </li>
-<li>The letter  may not be reduced any further.  </li>
-</ol>
+1. He can only reduce the value of a letter by $1$, i.e. he can change _d_ to _c_, but he cannot change _c_ to _d_ or _d_ to _b_.  
+2. The letter $a$ may not be reduced any further.  
 
-<p>Each reduction in the value of any letter is counted as a single operation. Find the minimum number of operations required to convert a given string into a palindrome.</p>
+Each reduction in the value of any letter is counted as a single operation. Find the minimum number of operations required to convert a given string into a palindrome.
 
-<p><strong>Example</strong> <br>
-   </p>
+**Example**   
+$s = \texttt{cde}$   
 
-<p>The following two operations are performed:  <em>cd<strong>e</strong></em> → <em>cd<strong>d</strong></em> → <em>cdc</em>.  Return .</p>
+The following two operations are performed:  _cd<strong>e</strong>_ &rarr; _cd<strong>d</strong>_ &rarr; _cdc_.  Return $2$.
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the <em>theLoveLetterMystery</em> function in the editor below.  </p>
+Complete the *theLoveLetterMystery* function in the editor below.  
 
-<p>theLoveLetterMystery has the following parameter(s):  </p>
+theLoveLetterMystery has the following parameter(s):  
 
-<ul>
-<li><em>string s</em>: the text of the letter   </li>
-</ul>
+- *string s*: the text of the letter   
 
-<p><strong>Returns</strong>   </p>
+**Returns**   
 
-<ul>
-<li><em>int:</em> the minimum number of operations  </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains an integer , the number of queries. <br>
-The next  lines will each contain a string .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><p> <br>
- | s |  <br>
-All strings are composed of lower case English letters, <em>ascii[a-z]</em>, with no spaces.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre>STDIN   Function
+- *int:* the minimum number of operations
+
+**Input Format:**
+
+The first line contains an integer $q$, the number of queries.  
+The next $q$ lines will each contain a string $s$.
+
+**Constraints:**
+
+$1 \le q \le 10$  
+$1 \le$ | s | $\le 10^4$  
+All strings are composed of lower case English letters, *ascii[a-z]*, with no spaces.
+
+**Sample Input:**
+
+```
+STDIN   Function
 -----   --------
 4       q = 4
 abc     query 1 = 'abc'
 abcba
 abcd
 cba
-</pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>2
+```
+
+**Sample Output:**
+
+```
+2
 0
 4
 2
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><ol>
+```
+
+**Explanation:**
+
+<ol>
 <li>For the first query, <em>ab<strong>c</strong> → ab<strong>b</strong> → aba</em>.</li>
 <li>For the second query, <em>abcba</em> is already a palindromic string.</li>
 <li>For the third query, <em>abc<strong>d</strong> → abc<strong>c</strong> → abc<strong>b</strong> → ab<strong>c</strong>a → abba</em>.</li>
 <li>For the fourth query, <em><strong>c</strong>ba → <strong>b</strong>ba → aba</em>.  </li>
-</ol></div></div></div>
+</ol>

@@ -2,51 +2,58 @@
 
 **Domain:** C++  
 **Subdomain:** Introduction  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>A <a href="http://en.wikipedia.org/wiki/Pointer_%28computer_programming%29">pointer</a> in C++ is used to share a memory address among different contexts (primarily functions). They are used whenever a function needs to modify the content of a variable, but it does not have ownership. <br>
+A [pointer](http://en.wikipedia.org/wiki/Pointer_%28computer_programming%29) in C++ is used to share a memory address among different contexts (primarily functions). They are used whenever a function needs to modify the content of a variable, but it does not have ownership.  
 <br>
-In order to access the memory address of a variable, , prepend it with  sign. For example, <code>&amp;val</code> returns the memory address of . <br>
+In order to access the memory address of a variable, $val$, prepend it with $\&$ sign. For example, `&val` returns the memory address of $val$.  
 <br>
-This memory address is assigned to a pointer and can be shared among functions. For example,  assigns the memory address of  to pointer . To access the content of the memory pointed to, prepend the variable name with a <code>*</code>. For example, <code>*p</code> will return the value stored in  and any modification to it will be performed on .</p>
+This memory address is assigned to a pointer and can be shared among functions. For example, $int^* p = \&val$ assigns the memory address of $val$ to pointer $p$. To access the content of the memory pointed to, prepend the variable name with a `*`. For example, `*p` will return the value stored in $val$ and any modification to it will be performed on $val$.
 
-<pre><code>void increment(int *v) {
-    (*v)++;
-}
+	void increment(int *v) {
+    	(*v)++;
+    }
+    
+    int main() {
+    	int a;
+        scanf("%d", &a);
+        increment(&a);
+        printf("%d", a);
+    	return 0;
+    }  
+    
+**Function Description**  
 
-int main() {
-    int a;
-    scanf("%d", &amp;a);
-    increment(&amp;a);
-    printf("%d", a);
-    return 0;
-}  
-</code></pre>
+Complete the *update* function in the editor below.  
 
-<p><strong>Function Description</strong>  </p>
+*update* has the following parameters:  
 
-<p>Complete the <em>update</em> function in the editor below.  </p>
+- *int \*a:* an integer  
+- *int \*b:* an integer  
 
-<p><em>update</em> has the following parameters:  </p>
+**Returns**  
 
-<ul>
-<li><em>int *a:</em> an integer  </li>
-<li><em>int *b:</em> an integer  </li>
-</ul>
+- The function is declared with a `void` return type, so there is no value to return. Modify the values in memory so that $a$ contains their sum and $b$ contains their absoluted difference.  
 
-<p><strong>Returns</strong>  </p>
+- $a' = a+b$
+- $b' = |a-b|$
 
-<ul>
-<li><p>The function is declared with a <code>void</code> return type, so there is no value to return. Modify the values in memory so that  contains their sum and  contains their absoluted difference.  </p></li>
-<li><p></p></li>
-<li></li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>Input will contain two integers,  and , separated by a newline.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>4
+**Input Format:**
+
+Input will contain two integers, $a$ and $b$, separated by a newline.
+
+**Sample Input:**
+
+```
+4
 5
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>9
+```
+
+**Sample Output:**
+
+```
+9
 1
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><ul>
-<li></li>
-<li></li>
-</ul></div></div></div>
+```

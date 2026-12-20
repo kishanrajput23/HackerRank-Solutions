@@ -2,60 +2,80 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>A space explorer's ship crashed on Mars! They send a series of <code>SOS</code> messages to Earth for help. </p>
+A space explorer's ship crashed on Mars! They send a series of `SOS` messages to Earth for help. 
 
-<p><img src="https://s3.amazonaws.com/hr-challenge-images/16032/1453204202-9e3fd295bb-NASA_Mars_Rover.jpg" title="NASA_Mars_Rover.jpg"></p>
+<img src="https://s3.amazonaws.com/hr-challenge-images/16032/1453204202-9e3fd295bb-NASA_Mars_Rover.jpg" title="NASA_Mars_Rover.jpg" />
 
-<p>Letters in some of the <code>SOS</code> messages are altered by cosmic radiation during transmission. Given the signal received by Earth as a string, , determine how many letters of the <code>SOS</code> message have been changed by radiation.</p>
+Letters in some of the `SOS` messages are altered by cosmic radiation during transmission. Given the signal received by Earth as a string, $s$, determine how many letters of the `SOS` message have been changed by radiation.
 
-<p><strong>Example</strong>  </p>
+**Example**  
 
-<p>  </p>
+$s = \text{'SOSTOT'}$  
 
-<p>The original message was <code>SOSSOS</code>.  Two of the message's characters were changed in transit.  </p>
+The original message was `SOSSOS`.  Two of the message's characters were changed in transit.  
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the <em>marsExploration</em> function in the editor below.  </p>
+Complete the *marsExploration* function in the editor below.  
 
-<p>marsExploration has the following parameter(s):</p>
+marsExploration has the following parameter(s):
 
-<ul>
-<li><em>string s:</em> the string as received on Earth  </li>
-</ul>
+- *string s:* the string as received on Earth  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em> the number of letters changed during transmission  </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>There is one line of input: a single string, . </p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li></li>
-<li></li>
-<li> will contain only uppercase English letters, ascii[A-Z].</li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>SOSSPSSQSSOR</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>3</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p> = <strong>SOSSPSSQSSOR</strong>, and signal length . They sent  <code>SOS</code> messages (i.e.: ).</p>
+- *int:* the number of letters changed during transmission
 
-<pre>Expected signal: SOSSOSSOSSOS
-Recieved signal: SOSSPSSQSSOR
-Difference:          X  X   X
-</pre></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>SOSSOT</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>1</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 1</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p> = <strong>SOSSOT</strong>, and signal length . They sent  <code>SOS</code> messages (i.e.: ).</p>
+**Input Format:**
 
-<pre>Expected Signal: SOSSOS     
-Received Signal: SOSSOT
-Difference:           X
-</pre></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 2</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>SOSSOSSOS</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 2</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>0</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 2</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>Since no character is altered, return 0.</p></div></div></div>
+There is one line of input: a single string, $s$.
+
+**Constraints:**
+
+* $1 \le \text{ length of }s \le 99$
+* $ \text{ length of }s \text{ modulo } \ 3=0$
+* $s$ will contain only uppercase English letters, ascii[A-Z].
+
+**Sample Input 0:**
+
+```
+SOSSPSSQSSOR
+```
+
+**Sample Output 0:**
+
+```
+3
+```
+
+**Sample Input 1:**
+
+```
+SOSSOT
+```
+
+**Sample Output 1:**
+
+```
+1
+```
+
+**Sample Input 2:**
+
+```
+SOSSOSSOS
+```
+
+**Sample Output 2:**
+
+```
+0
+```
+
+**Explanation 2:**
+
+<p>Since no character is altered, return 0.</p>

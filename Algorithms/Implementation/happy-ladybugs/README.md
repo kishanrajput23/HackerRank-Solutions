@@ -2,99 +2,97 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Happy Ladybugs is a board game having the following properties:</p>
+Happy Ladybugs is a board game having the following properties:
 
-<ul>
-<li>The board is represented by a string, , of length . The  character of the string, , denotes the  cell of the board.
+* The board is represented by a string, $b$, of length $n$. The $i^{th}$ character of the string, $b[i]$, denotes the $i^{th}$ cell of the board.
+    * If $b[i]$ is an underscore (i.e., `_`), it means the $i^{th}$ cell of the board is empty.
+    * If $b[i]$ is an uppercase English alphabetic letter (ascii[A-Z]), it means the $i^{th}$ cell contains a ladybug of color $b[i]$.
+    * String $b$ will not contain any other characters.
+- A ladybug is *happy* only when its left or right adjacent cell (i.e., $b[i \pm 1]$) is occupied by another ladybug having the same color.
+- In a single move, you can move a ladybug from its current position to any empty cell. 
+<br>
 
-<ul><li>If  is an underscore (i.e., <code>_</code>), it means the  cell of the board is empty.</li>
-<li>If  is an uppercase English alphabetic letter (ascii[A-Z]), it means the  cell contains a ladybug of color .</li>
-<li>String  will not contain any other characters.</li></ul></li>
-<li>A ladybug is <em>happy</em> only when its left or right adjacent cell (i.e., ) is occupied by another ladybug having the same color.</li>
-<li>In a single move, you can move a ladybug from its current position to any empty cell. 
-<br></li>
-</ul>
+Given the values of $n$ and $b$ for $g$ games of Happy Ladybugs, determine if it's possible to make all the ladybugs happy. For each game, return `YES` if all the ladybugs can be made happy through some number of moves.  Otherwise, return `NO`.      
+**Example**     
+$b=[YYR\_B\_BR]$    
 
-<p>Given the values of  and  for  games of Happy Ladybugs, determine if it's possible to make all the ladybugs happy. For each game, return <code>YES</code> if all the ladybugs can be made happy through some number of moves.  Otherwise, return <code>NO</code>. <br>
-<strong>Example</strong> <br>
-    </p>
+You can move the rightmost $B$ and $R$ to make $b=[YYRRBB\_\_]$ and all the ladybugs are happy. Return `YES`.   
 
-<p>You can move the rightmost  and  to make  and all the ladybugs are happy. Return <code>YES</code>.   </p>
+**Function Description**  
 
-<p><strong>Function Description</strong>  </p>
+Complete the *happyLadybugs* function in the editor below.   
 
-<p>Complete the <em>happyLadybugs</em> function in the editor below.   </p>
+happyLadybugs has the following parameters:
 
-<p>happyLadybugs has the following parameters:</p>
+- *string b:* the initial positions and colors of the ladybugs   
 
-<ul>
-<li><em>string b:</em> the initial positions and colors of the ladybugs   </li>
-</ul>
+**Returns**   
 
-<p><strong>Returns</strong>   </p>
+- *string:* either `YES` or `NO`
 
-<ul>
-<li><em>string:</em> either <code>YES</code> or <code>NO</code>   </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains an integer , the number of games.  </p>
+**Input Format:**
 
-<p>The next  pairs of lines are in the following format:  </p>
+The first line contains an integer $g$, the number of games.  
 
-<ul>
-<li>The first line contains an integer , the number of cells on the board.  </li>
-<li>The second line contains a string  that describes the  cells of the board.  </li>
-</ul></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li></li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span>4</span>
-<span>7</span>
-<span>RBY_YBR</span>
-<span>6</span>
-<span>X_Y__X</span>
-<span>2</span>
-<span>__</span>
-<span>6</span>
-<span>B_RRBR</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-<span>NO</span>
-<span>YES</span>
-<span>YES</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>The four games of Happy Ladybugs are explained below:</p>
+The next $g$ pairs of lines are in the following format:  
 
-<ol>
-<li>Initial board: <br>
-<img src="https://s3.amazonaws.com/hr-challenge-images/21763/1474897921-a3088b360d-lady.png" alt="lady.png" title=""> <br>
-After the first move: <br>
-<img src="https://s3.amazonaws.com/hr-challenge-images/21763/1474897973-d5796f2e22-lady1.png" alt="lady(1).png" title=""> <br>
-After the second move: <br>
-<img src="https://s3.amazonaws.com/hr-challenge-images/21763/1474898037-7fb2f25594-lady2.png" alt="lady(2).png" title=""> <br>
-After the third move: <br>
-<img src="https://s3.amazonaws.com/hr-challenge-images/21763/1474898044-9df051fcde-lady3.png" alt="lady(3).png" title=""> <br>
-Now all the ladybugs are happy, so we print <code>YES</code> on a new line.</li>
-<li>There is no way to make the ladybug having color <code>Y</code> happy, so we print <code>NO</code> on a new line.</li>
-<li>There are no unhappy ladybugs, so we print <code>YES</code> on a new line.</li>
-<li>Move the rightmost  and  to form .</li>
-</ol></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>5</span>
-<span>5</span>
-<span>AABBC</span>
-<span>7</span>
-<span>AABBC_C</span>
-<span>1</span>
-<span>_</span>
-<span>10</span>
-<span>DD__FQ_QQF</span>
-<span>6</span>
-<span>AABCBC</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span></span><span>NO</span>
-<span>YES</span>
-<span>YES</span>
-<span>YES</span>
-<span>NO</span>
-</pre></div>
-</div></div></div>
+- The first line contains an integer $n$, the number of cells on the board.  
+- The second line contains a string $b$ that describes the $n$ cells of the board.
+
+**Constraints:**
+
+* $1 \le g,n \le 100$  
+* $b[i] \in \{\_,ascii[A-Z]\}$
+
+**Sample Input 0:**
+
+```
+4
+7
+RBY_YBR
+6
+X_Y__X
+2
+__
+6
+B_RRBR
+```
+
+**Sample Output 0:**
+
+```
+YES
+NO
+YES
+YES
+```
+
+**Sample Input 1:**
+
+```
+5
+5
+AABBC
+7
+AABBC_C
+1
+_
+10
+DD__FQ_QQF
+6
+AABCBC
+```
+
+**Sample Output 1:**
+
+```
+NO
+YES
+YES
+YES
+NO
+```

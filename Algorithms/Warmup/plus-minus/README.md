@@ -2,41 +2,55 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Warmup  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Given an array of integers, calculate the ratios of its elements that are , , and . Print the decimal value of each fraction on a new line with 6 places after the decimal.</p>
+Given an array of integers, calculate the ratios of its elements that are $positive$, $negative$, and $zero$. Print the decimal value of each fraction on a new line with 6 places after the decimal.
 
-<p><strong>Note:</strong> This challenge introduces precision problems. The test cases are scaled to six decimal places, though answers with absolute error of up to  are acceptable.</p>
+**Note:** This challenge introduces precision problems. The test cases are scaled to six decimal places, though answers with absolute error of up to $10^{-4}$ are acceptable.
 
-<p><strong>Example</strong> <br>
-  </p>
+**Example**  
+$arr = [1,1,0,-1,-1]$  
 
-<p>There are  elements: two positive, two negative and one zero.  Their ratios are ,  and .  Results are printed as:  </p>
+There are $n=5$ elements: two positive, two negative and one zero.  Their ratios are $\frac{2}{5} = 0.400000$, $\frac{2}{5} = 0.400000$ and $\frac{1}{5} = 0.200000$.  Results are printed as:  
 
-<pre><code>0.400000
-0.400000
-0.200000
-</code></pre>
+    0.400000
+    0.400000
+    0.200000
+    
+**Function Description**
 
-<p><strong>Function Description</strong></p>
+Complete the $plusMinus$ function with the following parameter(s):
 
-<p>Complete the  function with the following parameter(s):</p>
+- $int\ arr[n]$: an array of integers
 
-<ul>
-<li>: an array of integers</li>
-</ul>
+**Print**  
+	Print the ratios of positive, negative and 	zero values in the array.  Each value should be printed on a separate line with $6$ digits after the decimal.  The function should not return a value.
 
-<p><strong>Print</strong> <br>
-    Print the ratios of positive, negative and  zero values in the array.  Each value should be printed on a separate line with  digits after the decimal.  The function should not return a value.  </p></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains an integer, , the size of the array. <br>
-The second line contains  space-separated integers that describe .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><p> <br>
-  </p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>STDIN           Function
+**Input Format:**
+
+The first line contains an integer, $n$, the size of the array.	 
+The second line contains $n$ space-separated integers that describe $arr[n]$.
+
+**Constraints:**
+
+$0 \lt n \le 100$  
+$-100 \le arr[i] \le 100$
+
+**Sample Input:**
+
+```
+STDIN           Function
 -----           --------
 6               arr[] size n = 6
 -4 3 -9 0 4 1   arr = [-4, 3, -9, 0, 4, 1]
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>0.500000
+```
+
+**Sample Output:**
+
+```
+0.500000
 0.333333
 0.166667
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>There are  positive numbers,  negative numbers, and  zero in the array. <br>
-The proportions of occurrence are positive:  , negative:   and zeros:  .  </p></div></div></div>
+```

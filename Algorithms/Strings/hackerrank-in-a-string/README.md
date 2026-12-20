@@ -2,65 +2,78 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>We say that a string contains the word <code>hackerrank</code> if a <a href="https://en.wikipedia.org/wiki/Subsequence">subsequence</a> of its characters spell the word <code>hackerrank</code>.  Remeber that a subsequence maintains the order of characters selected from a sequence.   </p>
+We say that a string contains the word `hackerrank` if a [subsequence](https://en.wikipedia.org/wiki/Subsequence) of its characters spell the word `hackerrank`.  Remeber that a subsequence maintains the order of characters selected from a sequence.   
 
-<p>More formally, let  be the respective indices of <code>h</code>, <code>a</code>, <code>c</code>, <code>k</code>, <code>e</code>, <code>r</code>, <code>r</code>, <code>a</code>, <code>n</code>, <code>k</code> in string . If  is true, then  contains <code>hackerrank</code>.</p>
+More formally, let $p[0], p[1], \cdots, p[9]$ be the respective indices of `h`, `a`, `c`, `k`, `e`, `r`, `r`, `a`, `n`, `k` in string $s$. If $p[0] < p[1] < p[2] < \cdots < p[9]$ is true, then $s$ contains `hackerrank`.
 
-<p>For each query, print <code>YES</code> on a new line if the string contains <code>hackerrank</code>, otherwise, print <code>NO</code>.  </p>
+For each query, print `YES` on a new line if the string contains `hackerrank`, otherwise, print `NO`.  
 
-<p><strong>Example</strong> <br>
-  </p>
+**Example**  
+$s=\text{haacckkerrannkk}$  
 
-<p>This contains a subsequence of all of the characters in the proper order.  Answer <code>YES</code>  </p>
+This contains a subsequence of all of the characters in the proper order.  Answer `YES`  
 
-<p>  </p>
+$s=\text{haacckkerannk}$  
 
-<p>This is missing the second 'r'.  Answer <code>NO</code>.  </p>
+This is missing the second 'r'.  Answer `NO`.  
 
-<p>  </p>
+$s = \text{hccaakkerrannkk}$  
 
-<p>There is no 'c' after the first occurrence of an 'a', so answer <code>NO</code>.  </p>
+There is no 'c' after the first occurrence of an 'a', so answer `NO`.  
 
-<p><strong>Function Description</strong>  </p>
 
-<p>Complete the <em>hackerrankInString</em> function in the editor below.   </p>
+**Function Description**  
 
-<p>hackerrankInString has the following parameter(s):  </p>
+Complete the *hackerrankInString* function in the editor below.   
 
-<ul>
-<li><em>string s:</em> a string   </li>
-</ul>
+hackerrankInString has the following parameter(s):  
 
-<p><strong>Returns</strong>  </p>
+- *string s:* a string   
 
-<ul>
-<li><em>string:</em> <code>YES</code> or <code>NO</code></li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains an integer , the number of queries. <br>
-Each of the next  lines contains a single query string .  </p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li></li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>2</span>
-<span>hereiamstackerrank</span>
-<span>hackerworld</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-<span>NO</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>We perform the following  queries:</p>
+**Returns**  
 
-<ol>
-<li> <br>
-The characters of <code>hackerrank</code> are bolded in the string above. Because the string contains all the characters in <code>hackerrank</code> in the same exact order as they appear in <code>hackerrank</code>, we return <code>YES</code>.</li>
-<li> does not contain the last three characters of <code>hackerrank</code>, so we return <code>NO</code>.</li>
-</ol></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>2</span>
-<span>hhaacckkekraraannk</span>
-<span>rhbaasdndfsdskgbfefdbrsdfhuyatrjtcrtyytktjjt</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-<span>NO</span>
-</pre></div>
-</div></div></div>
+- *string:* `YES` or `NO`
+
+**Input Format:**
+
+The first line contains an integer $q$, the number of queries.	
+Each of the next $q$ lines contains a single query string $s$.
+
+**Constraints:**
+
++ $2 \le q \le 10^2$  
++ $10 \le \text{ length of }s \le 10^4$
+
+**Sample Input 0:**
+
+```
+2
+hereiamstackerrank
+hackerworld
+```
+
+**Sample Output 0:**
+
+```
+YES
+NO
+```
+
+**Sample Input 1:**
+
+```
+2
+hhaacckkekraraannk
+rhbaasdndfsdskgbfefdbrsdfhuyatrjtcrtyytktjjt
+```
+
+**Sample Output 1:**
+
+```
+YES
+NO
+```

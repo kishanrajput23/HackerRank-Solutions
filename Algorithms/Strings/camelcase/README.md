@@ -2,51 +2,51 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>There is a sequence of words in <a href="https://en.wikipedia.org/wiki/CamelCase">CamelCase</a> as a string of letters, , having the following properties:</p>
+There is a sequence of words in [CamelCase](https://en.wikipedia.org/wiki/CamelCase) as a string of letters, $s$, having the following properties:
 
-<ul>
-<li>It is a concatenation of one or more <em>words</em> consisting of English letters.</li>
-<li>All letters in the first word are <em>lowercase</em>. </li>
-<li>For each of the subsequent words, the first letter is <em>uppercase</em> and rest of the letters are <em>lowercase</em>.</li>
-</ul>
+* It is a concatenation of one or more *words* consisting of English letters.
+* All letters in the first word are *lowercase*. 
+* For each of the subsequent words, the first letter is *uppercase* and rest of the letters are *lowercase*.
 
-<p>Given , determine the number of words in .</p>
+Given $s$, determine the number of words in $s$.
 
-<p><strong>Example</strong> <br>
-  </p>
+**Example**  
+$s = \textit{oneTwoThree}$  
 
-<p>There are  words in the string: 'one', 'Two', 'Three'.  </p>
+There are $3$ words in the string: 'one', 'Two', 'Three'.  
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the <em>camelcase</em> function in the editor below.  </p>
+Complete the *camelcase* function in the editor below.  
 
-<p>camelcase has the following parameter(s):</p>
+camelcase has the following parameter(s):
 
-<ul>
-<li><em>string s</em>: the string to analyze   </li>
-</ul>
+- *string s*: the string to analyze   
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em> the number of words in   </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single line containing string .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li></li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>saveChangesInTheEditor
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>5
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>String  contains five words:</p>
+- *int:* the number of words in $s$
 
-<ol>
-<li>save</li>
-<li>Changes</li>
-<li>In</li>
-<li>The</li>
-<li>Editor</li>
-</ol>
+**Input Format:**
 
-<p><sub>Need help? Try <a href="https://www.hackerrank.com/challenges/solve-me-first">this problem</a> first to get familiar with HackerRank environment.</sub></p></div></div></div>
+A single line containing string $s$.
+
+**Constraints:**
+
+* $ 1 \le \text{length of s} \le 10^5 $
+
+**Sample Input:**
+
+```
+saveChangesInTheEditor
+```
+
+**Sample Output:**
+
+```
+5
+```

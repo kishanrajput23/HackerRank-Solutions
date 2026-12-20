@@ -2,63 +2,65 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Bit Manipulation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Given two integers,  and , find the maximal value of  <a href="http://en.wikipedia.org/wiki/Bitwise_operation#XOR">xor</a> , written , where  and  satisfy the following condition:</p>
+Given two integers, $l$ and $r$, find the maximal value of $a$ [xor](http://en.wikipedia.org/wiki/Bitwise_operation#XOR) $b$, written $a \oplus b$, where $a$ and $b$ satisfy the following condition:
 
-<p>  </p>
+$l \le a \le b \le r$  
 
-<p>For example, if  and , then <br>
- <br>
- <br>
-  </p>
+For example, if $l = 11$ and $r = 12$, then  
+$11 \oplus 11 = 0$  
+$11 \oplus 12 = 7$  
+$12 \oplus 12 = 0$  
 
-<p>Our maximum value is .  </p>
+Our maximum value is $7$.  
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the <em>maximizingXor</em> function in the editor below.  It must return an integer representing the maximum value calculated.  </p>
+Complete the *maximizingXor* function in the editor below.  It must return an integer representing the maximum value calculated.  
 
-<p>maximizingXor has the following parameter(s):</p>
+maximizingXor has the following parameter(s):
 
-<ul>
-<li><em>l</em>: an integer, the lower bound, inclusive  </li>
-<li><em>r</em>: an integer, the upper bound, inclusive  </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains the integer . <br>
-The second line contains the integer .    </p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><p><sup>3</sup>  </p></div></div></div><div class='challenge_output_format'><div class='msB challenge_output_format_title'><p><strong>Output Format</strong></p></div><div class='msB challenge_output_format_body'><div class='hackdown-content'><p>Return the maximal value of the xor operations for all permutations of the integers from  to , inclusive.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>10</span>
-<span>15</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>7</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>Here  and . Testing all pairs:   </p>
+- *l*: an integer, the lower bound, inclusive  
+- *r*: an integer, the upper bound, inclusive
 
-<p> <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
- <br>
-  </p>
+**Input Format:**
 
-<p>Two pairs, <em>(10, 13)</em> and <em>(11, 12)</em> have the xor value <em>7</em>, and this is maximal. </p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>11</span>
-<span>100</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span></span><span>127</span>
-</pre></div>
-</div></div></div>
+The first line contains the integer $l$.  
+The second line contains the integer $r$.
+
+**Constraints:**
+
+$1 \le l \le r \le 10$<sup>3</sup>
+
+**Output Format:**
+
+Return the maximal value of the xor operations for all permutations of the integers from $l$ to $r$, inclusive.
+
+**Sample Input 0:**
+
+```
+10
+15
+```
+
+**Sample Output 0:**
+
+```
+7
+```
+
+**Sample Input 1:**
+
+```
+11
+100
+```
+
+**Sample Output 1:**
+
+```
+127
+```

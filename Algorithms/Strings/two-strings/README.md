@@ -2,59 +2,68 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Given two strings, determine if they share a common substring.  A substring may be as small as one character.  </p>
+Given two strings, determine if they share a common substring.  A substring may be as small as one character.  
 
-<p><strong>Example</strong> <br>
- <br>
-  </p>
+**Example**   
+$s1 = \text{'and'}$  
+$s2 = \text{'art'}$  
 
-<p>These share the common substring .  </p>
+These share the common substring $a$.  
 
-<p> <br>
-  </p>
+$s1 = \text{'be'}$  
+$s2 = \text{'cat'}$  
 
-<p>These do not share a substring.  </p>
+These do not share a substring.  
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the function <em>twoStrings</em> in the editor below.    </p>
+Complete the function *twoStrings* in the editor below.    
 
-<p>twoStrings has the following parameter(s):  </p>
+twoStrings has the following parameter(s):  
 
-<ul>
-<li><em>string s1:</em>  a string</li>
-<li><em>string s2:</em>  another string    </li>
-</ul>
+- *string s1:*  a string
+- *string s2:*  another string    
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>string:</em> either <code>YES</code> or <code>NO</code></li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains a single integer , the number of test cases.     </p>
+- *string:* either `YES` or `NO`
 
-<p>The following  pairs of lines are as follows:</p>
+**Input Format:**
 
-<ul>
-<li>The first line contains string .</li>
-<li>The second line contains string .</li>
-</ul></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li> and  consist of characters in the range ascii[a-z].</li>
-<li></li>
-<li></li>
-</ul></div></div></div><div class='challenge_output_format'><div class='msB challenge_output_format_title'><p><strong>Output Format</strong></p></div><div class='msB challenge_output_format_body'><div class='hackdown-content'><p>For each pair of strings, return <code>YES</code> or <code>NO</code>.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>2
+The first line contains a single integer $p$, the number of test cases.		
+
+The following $p$ pairs of lines are as follows:
+
+- The first line contains string $s1$.
+- The second line contains string $s2$.
+
+**Constraints:**
+
+- $s1$ and $s2$ consist of characters in the range ascii[a-z].
+- $1 \le p \le 10$
+- $1 \le |s1|, |s2| \le 10^5$
+
+**Output Format:**
+
+For each pair of strings, return `YES` or `NO`.
+
+**Sample Input:**
+
+```
+2
 hello
 world
 hi
 world
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>YES
-NO
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>We have  pairs to check:</p>
+```
 
-<ol>
-<li>, . The substrings  and  are common to both strings.  </li>
-<li>, .  and  share no common substrings.</li>
-</ol></div></div></div>
+**Sample Output:**
+
+```
+YES
+NO
+```

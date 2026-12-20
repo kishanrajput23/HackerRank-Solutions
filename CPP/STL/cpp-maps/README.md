@@ -2,63 +2,74 @@
 
 **Domain:** C++  
 **Subdomain:** STL  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Maps are a part of the C++ STL.Maps are associative containers that store elements formed by a combination of a key value and a mapped value, following a specific order.The mainly used member functions of maps are:</p>
+Maps are a part of the C++ STL.Maps are associative containers that store elements formed by a combination of a key value and a mapped value, following a specific order.The mainly used member functions of maps are:
 
-<ul>
-<li><p><em>Map Template:</em></p>
+- *Map Template:*
 
-<pre><code>std::map &lt;key_type, data_type&gt;
-</code></pre></li>
-<li><p><em>Declaration:</em></p>
+		std::map <key_type, data_type>
 
-<pre><code>map&lt;string,int&gt;m; //Creates a map m where key_type is of type string and data_type is of type int.
-</code></pre></li>
-<li><p><em>Size:</em></p>
+- *Declaration:*
 
-<pre><code>int length=m.size(); //Gives the size of the map.
-</code></pre></li>
-<li><p><em>Insert:</em></p>
+		map<string,int>m; //Creates a map m where key_type is of type string and data_type is of type int.
+       
+- *Size:*
 
-<pre><code>m.insert(make_pair("hello",9)); //Here the pair is inserted into the map where the key is "hello" and the value associated with it is 9.
-</code></pre></li>
-<li><p><em>Erasing an element:</em></p>
+		int length=m.size(); //Gives the size of the map.
+        
+- *Insert:*
 
-<pre><code>m.erase(val); //Erases the pair from the map where the key_type is val.
-</code></pre></li>
-<li><p><em>Finding an element:</em></p>
+		m.insert(make_pair("hello",9)); //Here the pair is inserted into the map where the key is "hello" and the value associated with it is 9.
+        
+- *Erasing an element:*
 
-<pre><code>map&lt;string,int&gt;::iterator itr=m.find(val); //Gives the iterator to the element val if it is found otherwise returns m.end() .
-Ex: map&lt;string,int&gt;::iterator itr=m.find("Maps"); //If Maps is not present as the key value then itr==m.end().
-</code></pre></li>
-<li><p><em>Accessing the value stored in the key:</em></p>
+		m.erase(val); //Erases the pair from the map where the key_type is val.
+        
+- *Finding an element:*
 
-<pre><code>To get the value stored of the key "MAPS" we can do m["MAPS"] or we can get the iterator using the find function and then by itr-&gt;second we can access the value.
-</code></pre></li>
-</ul>
+		map<string,int>::iterator itr=m.find(val); //Gives the iterator to the element val if it is found otherwise returns m.end() .
+        Ex: map<string,int>::iterator itr=m.find("Maps"); //If Maps is not present as the key value then itr==m.end().
+        
+- *Accessing the value stored in the key:*
+		
+        To get the value stored of the key "MAPS" we can do m["MAPS"] or we can get the iterator using the find function and then by itr->second we can access the value.
+        
 
-<p>To know more about maps <a href="http://www.cplusplus.com/reference/map/map/">click Here</a>.</p>
+To know more about maps [click Here](http://www.cplusplus.com/reference/map/map/).
 
-<p>You are appointed as the assistant to a  teacher in a school and  she is correcting the answer sheets of the students.Each student can have multiple answer sheets.So the teacher has  queries:</p>
+You are appointed as the assistant to a  teacher in a school and  she is correcting the answer sheets of the students.Each student can have multiple answer sheets.So the teacher has $Q$ queries:
 
-<p> :Add the marks  to the student whose name is .</p>
+$1\ X\  Y$ :Add the marks $Y$ to the student whose name is $X$.
 
-<p>: Erase the marks of the students whose name is .</p>
+$2\ X$: Erase the marks of the students whose name is $X$.
 
-<p>: Print the marks of the students whose name is .  (If  didn't get any marks print .)</p></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line of the input contains  where  is the number of queries. The next  lines contain  query each.The first integer,  of each query is the type of the query.If  query is of type , it consists of one string and an integer  and  where  is the name of the student and  is the marks of the student.If query is of type  or ,it consists of a single string  where  is the name of the student. </p>
+$3\ X$: Print the marks of the students whose name is $X$.  (If $X$ didn't get any marks print $0$.)
 
-<p><strong>Constraints</strong></p>
+**Input Format:**
 
-<p></p>
+The first line of the input contains $Q$ where $Q$ is the number of queries. The next $Q$ lines contain $1$ query each.The first integer, $type$ of each query is the type of the query.If  query is of type $1$, it consists of one string and an integer $X$ and $Y$ where $X$ is the name of the student and $Y$ is the marks of the student.If query is of type $2$ or $3$,it consists of a single string $X$ where $X$ is the name of the student. 
 
-<p></p>
+**Constraints**
 
-<p></p>
+$1 \le Q \le 10^5$
 
-<p></p></div></div></div><div class='challenge_output_format'><div class='msB challenge_output_format_title'><p><strong>Output Format</strong></p></div><div class='msB challenge_output_format_body'><div class='hackdown-content'><p>For queries of type  print the marks of the given student.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>7
+$1 \le type \le 3$
+
+$1 \le |X| \le 6$
+
+$1 \le Y \le 10^3$
+
+**Output Format:**
+
+For queries of type $3$ print the marks of the given student.
+
+**Sample Input:**
+
+```
+7
 1 Jesse 20
 1 Jess 12
 1 Jess 18
@@ -66,7 +77,12 @@ Ex: map&lt;string,int&gt;::iterator itr=m.find("Maps"); //If Maps is not present
 3 Jesse
 2 Jess
 3 Jess
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>30
+```
+
+**Sample Output:**
+
+```
+30
 20
 0
-</code></pre></div></div></div>
+```

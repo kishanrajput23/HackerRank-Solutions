@@ -2,54 +2,49 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Warmup  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>In this challenge, you need to calculate and print the sum of elements in an array, considering that some integers may be very large.</p>
+In this challenge, you need to calculate and print the sum of elements in an array, considering that some integers may be very large.
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the  function with the following parameter(s):</p>
+Complete the $aVeryBigSum$ function with the following parameter(s):
 
-<ul>
-<li>: an array of integers  </li>
-</ul>
+- $int\ ar[n]$: an array of integers  
 
-<p><strong>Return</strong></p>
+**Return**
 
-<ul>
-<li>: the sum of the array elements</li>
-</ul>
+- $long$: the sum of the array elements
 
-<p><strong>Input Format</strong> </p>
+**Input Format** 
 
-<p>The first line of the input consists of an integer . <br>
-The next line contains  space-separated integers contained in the array. </p>
+The first line of the input consists of an integer $n$.  
+The next line contains $n$ space-separated integers contained in the array. 
 
-<p><strong>Output Format</strong></p>
+**Output Format**
 
-<p>Return the integer sum of the elements in the array.</p>
+Return the integer sum of the elements in the array.
 
-<p><strong>Constraints</strong> <br>
- <br>
-  </p>
+**Constraints**  
+$1 \le n \le 10$  
+$0 \le ar[i] \le 10^{10}$  
 
-<p><strong>Sample Input</strong>  </p>
+**Sample Input**  
 
-<pre><code>STDIN                                                   Function
------                                                   --------
-5                                                       arr[] size n = 5
-1000000001 1000000002 1000000003 1000000004 1000000005  arr[...]  
-</code></pre>
+    STDIN                                                   Function
+    -----                                                   --------
+    5                                                       arr[] size n = 5
+    1000000001 1000000002 1000000003 1000000004 1000000005  arr[...]  
+    
 
-<p><strong>Output</strong>   </p>
+**Output**   
+	
+    5000000015
 
-<pre><code>5000000015
-</code></pre>
+**Note:** 
 
-<p><strong>Note:</strong> </p>
+The range of the 32-bit integer is $(-2^{31}) ~to~  (2^{31} -1)~ or~ [-2147483648,2147483647]$.   
 
-<p>The range of the 32-bit integer is .   </p>
-
-<p>When we add several integer values, the resulting sum might exceed the above range. You might need to use long int C/C++/Java to store such sums.  </p></div></div></div>
+When we add several integer values, the resulting sum might exceed the above range. You might need to use long int C/C++/Java to store such sums.

@@ -2,50 +2,49 @@
 
 **Domain:** C++  
 **Subdomain:** Classes  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Design a class named <em>Box</em> whose dimensions are integers and private to the class. The dimensions are labelled: length , breadth , and height . </p>
+Design a class named *Box* whose dimensions are integers and private to the class. The dimensions are labelled: length $l$, breadth $b$, and height $h$. 
 
-<p>The default constructor of the class should initialize , , and  to . </p>
+The default constructor of the class should initialize $l$, $b$, and $h$ to $0$. 
 
-<p>The parameterized constructor <em>Box(int length, int breadth, int height)</em> should initialize <em>Box</em>'s  and  to length, breadth and height.</p>
+The parameterized constructor *Box(int length, int breadth, int height)* should initialize *Box*'s $l, b$ and $h$ to length, breadth and height.
 
-<p>The copy constructor <em>Box</em><em>Box</em> ) should set  and  to 's  and , respectively. </p>
+The copy constructor *Box*$($*Box* $B$) should set $l, b$ and $h$ to $B$'s $l, b$ and $h$, respectively. 
 
-<p>Apart from the above, the class should have  functions:  </p>
+Apart from the above, the class should have $4$ functions:  
 
-<ul>
-<li><em>int getLength()</em>  - Return box's length  </li>
-<li><em>int getBreadth()</em> - Return box's breadth  </li>
-<li><em>int getHeight()</em>  - Return box's height    </li>
-<li><em>long long CalculateVolume()</em> - Return the volume of the box</li>
-</ul>
+- *int getLength()*  - Return box's length  
+- *int getBreadth()* - Return box's breadth  
+- *int getHeight()*  - Return box's height    
+- *long long CalculateVolume()* - Return the volume of the box
 
-<p>Overload the operator  for the class <em>Box</em>. <em>Box</em>   <em>Box</em>   if:</p>
+Overload the operator $<$ for the class *Box*. *Box* $A$ $<$ *Box* $B$  if:
 
-<ol>
-<li> &lt;   </li>
-<li> &lt;  and ==  </li>
-<li> &lt;  and == and ==  </li>
-</ol>
+1. $A.l$ < $B.l$  
+2. $A.b$ < $B.b$ and $A.l$==$B.l$  
+3. $A.h$ < $B.h$ and $A.b$==$B.b$ and $A.l$==$B.l$  
 
-<p>Overload operator  for the class <em>Box()</em>. <br>
-If  is an object of class <em>Box</em>:</p>
+Overload operator $<<$ for the class *Box()*.  
+If $B$ is an object of class *Box*:
 
-<p> should print ,  and  on a single line separated by spaces.</p>
+$cout<<B$ should print $B.l$, $B.b$ and $B.h$ on a single line separated by spaces.
 
-<p>For example,</p>
+For example,
+```cpp
+Box b1; // Should set b1.l = b1.b = b1.h = 0;
+Box b2(2, 3, 4); // Should set b1.l = 2, b1.b = 3, b1.h = 4;
+b2.getLength();	// Should return 2
+b2.getBreadth(); // Should return 3
+b2.getheight();	// Should return 4
+b2.CalculateVolume(); // Should return 24
+bool x = (b1 < b2);	// Should return true based on the conditions given
+cout<<b2; // Should print 2 3 4 in order.
+```
 
-<div><pre><span></span><span>Box</span> <span>b1</span><span>;</span> <span>// Should set b1.l = b1.b = b1.h = 0;</span>
-<span>Box</span> <span>b2</span><span>(</span><span>2</span><span>,</span> <span>3</span><span>,</span> <span>4</span><span>);</span> <span>// Should set b1.l = 2, b1.b = 3, b1.h = 4;</span>
-<span>b2</span><span>.</span><span>getLength</span><span>();</span>	<span>// Should return 2</span>
-<span>b2</span><span>.</span><span>getBreadth</span><span>();</span> <span>// Should return 3</span>
-<span>b2</span><span>.</span><span>getheight</span><span>();</span>	<span>// Should return 4</span>
-<span>b2</span><span>.</span><span>CalculateVolume</span><span>();</span> <span>// Should return 24</span>
-<span>bool</span> <span>x</span> <span>=</span> <span>(</span><span>b1</span> <span>&lt;</span> <span>b2</span><span>);</span>	<span>// Should return true based on the conditions given</span>
-<span>cout</span><span>&lt;&lt;</span><span>b2</span><span>;</span> <span>// Should print 2 3 4 in order.</span>
-</pre></div>
-</div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><p> <br>
-Two boxes being compared using the  operator will not have all three dimensions equal.</p></div></div></div>
+**Constraints:**
+
+$0 \le l,b,h \le 10^5$  
+Two boxes being compared using the $<$ operator will not have all three dimensions equal.

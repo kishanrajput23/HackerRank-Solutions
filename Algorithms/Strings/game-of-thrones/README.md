@@ -2,47 +2,85 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Dothraki are planning an attack to usurp King Robert's throne. King Robert learns of this conspiracy from Raven and plans to lock the single door through which the enemy can enter his kingdom.</p>
+Dothraki are planning an attack to usurp King Robert's throne. King Robert learns of this conspiracy from Raven and plans to lock the single door through which the enemy can enter his kingdom.
 
-<p><img src="https://s3.amazonaws.com/hr-assets/0/1526565753-0c557c119f-game-of-thrones.png" alt="door" title="block"></p>
+![door](https://s3.amazonaws.com/hr-assets/0/1526565753-0c557c119f-game-of-thrones.png "block")
 
-<p>But, to lock the door he needs a key that is an <a href="https://en.wikipedia.org/wiki/Anagram">anagram</a> of a <a href="http://en.wikipedia.org/wiki/Palindrome">palindrome</a>.  He starts to go through his box of strings, checking to see if they can be rearranged into a palindrome.  Given a string, determine if it can be rearranged into a palindrome.  Return the string <code>YES</code> or <code>NO</code>.  </p>
+But, to lock the door he needs a key that is an [anagram](https://en.wikipedia.org/wiki/Anagram) of a [palindrome](http://en.wikipedia.org/wiki/Palindrome).  He starts to go through his box of strings, checking to see if they can be rearranged into a palindrome.  Given a string, determine if it can be rearranged into a palindrome.  Return the string `YES` or `NO`.  
 
-<p><strong>Example</strong> <br>
-  </p>
+**Example**   
+$s = \text{'aabbccdd'}$  
 
-<p>One way this can be arranged into a palindrome is .  Return <code>YES</code>.</p>
+One way this can be arranged into a palindrome is $abcddcba$.  Return `YES`.
 
-<p><strong>Function Description</strong> <br>
-Complete the <em>gameOfThrones</em> function below. </p>
+**Function Description**  
+Complete the *gameOfThrones* function below. 
 
-<p>gameOfThrones has the following parameter(s):  </p>
+gameOfThrones has the following parameter(s):  
 
-<ul>
-<li><em>string s</em>: a string to analyze   </li>
-</ul>
+- *string s*: a string to analyze   
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>string:</em>  either <code>YES</code> or <code>NO</code>   </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single line which contains .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li> |s|   </li>
-<li> contains only lowercase letters in the range </li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>aaabbbb</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>A palindromic permutation of the given string is <em>bbaaabb</em>.   </p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>cdefghmnopqrstuvw</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>NO</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 1</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>Palindromes longer than 1 character are made up of <em>pairs</em> of characters.  There are none here.  </p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 2</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>cdcdcdcdeeeef</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 2</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 2</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>An example palindrome from the string:  <em>ddcceefeeccdd</em>.</p></div></div></div>
+- *string:*  either `YES` or `NO`
+
+**Input Format:**
+
+A single line which contains $s$.
+
+**Constraints:**
+
++ $1 \le$ |s| $\le 10^5$  
++ $s$ contains only lowercase letters in the range $ascii[a\ldots z]$
+
+**Sample Input 0:**
+
+```
+aaabbbb
+```
+
+**Sample Output 0:**
+
+```
+YES
+```
+
+**Explanation 0:**
+
+<p>A palindromic permutation of the given string is <em>bbaaabb</em>.   </p>
+
+**Sample Input 1:**
+
+```
+cdefghmnopqrstuvw
+```
+
+**Sample Output 1:**
+
+```
+NO
+```
+
+**Explanation 1:**
+
+<p>Palindromes longer than 1 character are made up of <em>pairs</em> of characters.  There are none here.  </p>
+
+**Sample Input 2:**
+
+```
+cdcdcdcdeeeef
+```
+
+**Sample Output 2:**
+
+```
+YES
+```
+
+**Explanation 2:**
+
+<p>An example palindrome from the string:  <em>ddcceefeeccdd</em>.</p>

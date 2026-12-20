@@ -2,53 +2,67 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>An avid hiker keeps meticulous records of their hikes. During the last hike that took exactly  steps, for every step it was noted if it was an <em>uphill</em>, , or a <em>downhill</em>,  step. Hikes always start and end at sea level, and each step up or down represents a  unit change in altitude. We define the following terms:</p>
+An avid hiker keeps meticulous records of their hikes. During the last hike that took exactly $steps$ steps, for every step it was noted if it was an *uphill*, $U$, or a *downhill*, $D$ step. Hikes always start and end at sea level, and each step up or down represents a $1$ unit change in altitude. We define the following terms:
 
-<ul>
-<li>A <em>mountain</em> is a sequence of consecutive steps <em>above</em> sea level, starting with a step <em>up</em> from sea level and ending with a step <em>down</em> to sea level.  </li>
-<li>A <em>valley</em> is a sequence of consecutive steps <em>below</em> sea level, starting with a step <em>down</em> from sea level and ending with a step <em>up</em> to sea level.</li>
-</ul>
+- A *mountain* is a sequence of consecutive steps *above* sea level, starting with a step *up* from sea level and ending with a step *down* to sea level.  
+- A *valley* is a sequence of consecutive steps *below* sea level, starting with a step *down* from sea level and ending with a step *up* to sea level.
 
-<p>Given the sequence of <em>up</em> and <em>down</em> steps during a hike, find and print the number of <em>valleys</em> walked through. </p>
+Given the sequence of *up* and *down* steps during a hike, find and print the number of *valleys* walked through. 
 
-<p><strong>Example</strong>  </p>
+**Example**  
 
-<p>
-  </p>
+$steps = 8$
+$path=[DDUUUUDD]$  
 
-<p>The hiker first enters a valley  units deep.  Then they climb out and up onto a mountain  units high.  Finally, the hiker returns to sea level and ends the hike.  </p>
+The hiker first enters a valley $2$ units deep.  Then they climb out and up onto a mountain $2$ units high.  Finally, the hiker returns to sea level and ends the hike.  
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the <em>countingValleys</em> function in the editor below.  </p>
+Complete the *countingValleys* function in the editor below.  
 
-<p>countingValleys has the following parameter(s):  </p>
+countingValleys has the following parameter(s):  
 
-<ul>
-<li><em>int steps</em>: the number of steps on the hike  </li>
-<li><em>string path</em>: a string describing the path  </li>
-</ul>
+- *int steps*: the number of steps on the hike  
+- *string path*: a string describing the path  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em>  the number of valleys traversed </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains an integer , the number of steps in the hike. <br>
-The second line contains a single string , of  characters that describe the path.</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li></li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>8
+- *int:*  the number of valleys traversed
+
+**Input Format:**
+
+The first line contains an integer $steps$, the number of steps in the hike. 	
+The second line contains a single string $path$, of $steps$ characters that describe the path.
+
+**Constraints:**
+
+- $2 \leq steps \leq 10^6$  
+- $path[i] \in \{UD\}$
+
+**Sample Input:**
+
+```
+8
 UDDDUDUU
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>1
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>If we represent <code>_</code> as sea level, a step up as <code>/</code>, and a step down as <code>\</code>, the hike can be drawn as:</p>
+```
+
+**Sample Output:**
+
+```
+1
+```
+
+**Explanation:**
+
+<p>If we represent <code>_</code> as sea level, a step up as <code>/</code>, and a step down as <code>\</code>, the hike can be drawn as:</p>
 
 <pre><code>_/\      _
    \    /
     \/\/
 </code></pre>
 
-<p>The hiker enters and leaves one valley.</p></div></div></div>
+<p>The hiker enters and leaves one valley.</p>

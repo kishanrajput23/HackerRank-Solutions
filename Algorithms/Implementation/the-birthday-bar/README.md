@@ -2,7 +2,7 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
@@ -48,3 +48,45 @@ The third line contains two space-separated integers, $d$ and $m$, Ron's birth d
 * ${1}\leq {s[i]}\leq {5}$, where (${0}\leq {i} \lt {n}$)     
 * ${1} \leq {d} \leq {31}$  
 * ${1} \leq {m} \leq {12}$
+
+**Sample Input 0:**
+
+```
+5
+1 2 1 3 2
+3 2
+```
+
+**Sample Output 0:**
+
+```
+2
+```
+
+**Sample Input 1:**
+
+```
+6
+1 1 1 1 1 1
+3 2
+```
+
+**Sample Output 1:**
+
+```
+0
+```
+
+**Sample Input 2:**
+
+```
+1
+4
+4 1
+```
+
+**Sample Output 2:**
+
+```
+1
+```

@@ -2,38 +2,48 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>There is a <em>strange counter</em>. At the first second, it displays the number . Each second, the number displayed by decrements by  until it reaches . In next second, the timer resets to  and continues counting down. The diagram below shows the counter values for each time  in the first three cycles:</p>
+There is a *strange counter*. At the first second, it displays the number $3$. Each second, the number displayed by decrements by $1$ until it reaches $1$. In next second, the timer resets to $2 \times \text{the initial number for the prior cycle}$ and continues counting down. The diagram below shows the counter values for each time $t$ in the first three cycles:
 
-<p><img src="https://s3.amazonaws.com/hr-challenge-images/22185/1469447349-bae87a5071-strange1.png" title="strange(1).png"></p>
+<img src="https://s3.amazonaws.com/hr-challenge-images/22185/1469447349-bae87a5071-strange1.png" title="strange(1).png" />
 
-<p>Find and print the value displayed by the counter at time .  </p>
+Find and print the value displayed by the counter at time $t$.  
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the <em>strangeCounter</em> function in the editor below.  </p>
+Complete the *strangeCounter* function in the editor below.  
 
-<p>strangeCounter has the following parameter(s):  </p>
+strangeCounter has the following parameter(s):  
 
-<ul>
-<li><em>int t:</em> an integer   </li>
-</ul>
+- *int t:* an integer   
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em> the value displayed at time   </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single integer, the value of .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li></li>
-</ul>
+- *int:* the value displayed at time $t$
 
-<p><strong>Subtask</strong></p>
+**Input Format:**
 
-<ul>
-<li> for  of the maximum score.</li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>4
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>6
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>Time  marks the beginning of the second cycle.  It is double the number displayed at the beginning of the first cycle:. This is shown in the diagram in the problem statement.</p></div></div></div>
+A single integer, the value of $t$.
+
+**Constraints:**
+
+* $1 \le t \le 10^{12}$
+
+**Subtask**
+
+* $1 \le t \le 10^{5}$ for $60 \%$ of the maximum score.
+
+**Sample Input:**
+
+```
+4
+```
+
+**Sample Output:**
+
+```
+6
+```

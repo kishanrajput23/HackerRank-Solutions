@@ -2,43 +2,52 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Warmup  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Given a time in <a href="https://en.wikipedia.org/wiki/12-hour_clock">-hour AM/PM format</a>, convert it to military (24-hour) time.  </p>
+Given a time in [$12$-hour AM/PM format](https://en.wikipedia.org/wiki/12-hour_clock), convert it to military (24-hour) time.  
 
-<p>Note: 
-- 12:00:00AM on a 12-hour clock is 00:00:00 on a 24-hour clock. <br>
-- 12:00:00PM on a 12-hour clock is 12:00:00 on a 24-hour clock.  </p>
+Note: 
+- 12:00:00AM on a 12-hour clock is 00:00:00 on a 24-hour clock.  
+- 12:00:00PM on a 12-hour clock is 12:00:00 on a 24-hour clock.  
 
-<p><strong>Example</strong>  </p>
+**Example**  
 
-<ul>
-<li><p>   </p>
+- $\text{s = '12:01:00PM'}$   
 
-<p>Return '12:01:00'.</p></li>
-<li><p>   </p>
+  Return '12:01:00'.
 
-<p>Return '00:01:00'.</p></li>
-</ul>
+- $\text{s = '12:01:00AM'}$   
 
-<p><strong>Function Description</strong>  </p>
+  Return '00:01:00'.
 
-<p>Complete the  function with the following parameter(s):</p>
+**Function Description**  
 
-<ul>
-<li>: a time in  hour format  </li>
-</ul>
+Complete the $timeConversion$ function with the following parameter(s):
 
-<p><strong>Returns</strong></p>
+- $string\ s$: a time in $12$ hour format  
 
-<ul>
-<li>: the time in  hour format</li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single string  that represents a time in -hour clock format (i.e.:  or ).</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>All input times are valid</li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>07:05:45PM</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span></span><span>19:05:45</span>
-</pre></div>
-</div></div></div>
+**Returns**
+
+- $string$: the time in $24$ hour format
+
+**Input Format:**
+
+A single string $s$ that represents a time in $12$-hour clock format (i.e.: $\text{hh:mm:ssAM}$ or $\text{hh:mm:ssPM}$).
+
+**Constraints:**
+
+- All input times are valid
+
+**Sample Input 0:**
+
+```
+07:05:45PM
+```
+
+**Sample Output 0:**
+
+```
+19:05:45
+```

@@ -2,33 +2,41 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>A <em>pangram</em> is a string that contains every letter of the alphabet.  Given a sentence determine whether it is a pangram in the English alphabet.  Ignore case.  Return either <code>pangram</code> or <code>not pangram</code> as appropriate.</p>
+A *pangram* is a string that contains every letter of the alphabet.  Given a sentence determine whether it is a pangram in the English alphabet.  Ignore case.  Return either `pangram` or `not pangram` as appropriate.
 
-<p><strong>Example</strong> <br>
-  </p>
+**Example**  
+$s = \text{'The quick brown fox jumps over the lazy dog'}$  
 
-<p>The string contains all letters in the English alphabet, so return <code>pangram</code>.</p>
+The string contains all letters in the English alphabet, so return `pangram`.
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the function <em>pangrams</em> in the editor below.  It should return the string <code>pangram</code> if the input string is a pangram.  Otherwise, it should return <code>not pangram</code>.  </p>
+Complete the function *pangrams* in the editor below.  It should return the string `pangram` if the input string is a pangram.  Otherwise, it should return `not pangram`.  
 
-<p>pangrams has the following parameter(s):</p>
+pangrams has the following parameter(s):
 
-<ul>
-<li><em>string s:</em> a string to test  </li>
-</ul>
+- *string s:* a string to test  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>string:</em> either <code>pangram</code> or <code>not pangram</code>  </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single line with string . </p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><p> <br>
-Each character of , </p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><p><strong>Sample Input 0</strong>  </p>
+- *string:* either `pangram` or `not pangram`
+
+**Input Format:**
+
+A single line with string $s$.
+
+**Constraints:**
+
+$0 \lt \text{ length of } s  \le 10^3$  
+Each character of $s$, $s[i] \in \{a-z, A-Z, \textit{space}\}$
+
+**Sample Input:**
+
+<p><strong>Sample Input 0</strong>  </p>
 
 <p><code>We promptly judged antique ivory buckles for the next prize</code></p>
 
@@ -50,4 +58,4 @@ Each character of , </p></div></div></div><div class='challenge_sample_input'><d
 
 <p><strong>Sample Explanation 0</strong></p>
 
-<p>The string lacks an <code>x</code>.  </p></div></div></div>
+<p>The string lacks an <code>x</code>.  </p>

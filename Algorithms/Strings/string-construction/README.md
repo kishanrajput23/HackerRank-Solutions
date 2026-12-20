@@ -2,65 +2,56 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Strings  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Amanda has a string of lowercase letters that she wants to copy to a new string.  She can perform the following operations with the given costs. She can perform them any number of times to construct a new string :</p>
+Amanda has a string of lowercase letters that she wants to copy to a new string.  She can perform the following operations with the given costs. She can perform them any number of times to construct a new string $p$:
 
-<ul>
-<li>Append a character to the end of string  at a cost of  dollar. </li>
-<li>Choose any <a href="https://en.wikipedia.org/wiki/Substring">substring</a> of  and append it to the end of  at no charge.</li>
-</ul>
+* Append a character to the end of string $p$ at a cost of $1$ dollar. 
+* Choose any [substring](https://en.wikipedia.org/wiki/Substring) of $p$ and append it to the end of $p$ at no charge.
 
-<p>Given  strings , find and print the <em>minimum</em> cost of copying each  to  on a new line.</p>
+Given $n$ strings $s[i]$, find and print the *minimum* cost of copying each $s[i]$ to $p[i]$ on a new line.
 
-<p>For example, given a string , it can be copied for  dollars.  Start by copying ,  and  individually at a cost of  dollar per character.  String  at this time.  Copy  to the end of  at no cost to complete the copy.  </p>
+For example, given a string $s = abcabc$, it can be copied for $3$ dollars.  Start by copying $a$, $b$ and $c$ individually at a cost of $1$ dollar per character.  String $p = abc$ at this time.  Copy $p[0:2]$ to the end of $p$ at no cost to complete the copy.  
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the <em>stringConstruction</em> function in the editor below.  It should return the minimum cost of copying a string.  </p>
+Complete the *stringConstruction* function in the editor below.  It should return the minimum cost of copying a string.  
 
-<p>stringConstruction has the following parameter(s):  </p>
+stringConstruction has the following parameter(s):  
 
-<ul>
-<li><em>s</em>: a string  </li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains a single integer , the number of strings. <br>
-Each of the next  lines contains a single string, .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li>  </li>
-</ul>
+- *s*: a string
 
-<p><strong>Subtasks</strong></p>
+**Input Format:**
 
-<ul>
-<li> for  of the maximum score.</li>
-</ul></div></div></div><div class='challenge_output_format'><div class='msB challenge_output_format_title'><p><strong>Output Format</strong></p></div><div class='msB challenge_output_format_body'><div class='hackdown-content'><p>For each string  print the minimum cost of constructing a new string  on a new line.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><pre><code>2
+The first line contains a single integer $n$, the number of strings. 	
+Each of the next $n$ lines contains a single string, $s[i]$.
+
+**Constraints:**
+
+- $1 \le n \le 5$  
+- $1 \le |s[i]| \le 10^5$  
+
+**Subtasks**
+
+- $1 \le |s[i]| \le 10^3$ for $\text{45%}$ of the maximum score.
+
+**Output Format:**
+
+For each string $s[i]$ print the minimum cost of constructing a new string $p[i]$ on a new line.
+
+**Sample Input:**
+
+```
+2
 abcd
 abab
-</code></pre></div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><pre><code>4
+```
+
+**Sample Output:**
+
+```
+4
 2
-</code></pre></div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p><em>Query 0:</em> We start with  and .</p>
-
-<ol>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-</ol>
-
-<p>Because the total cost of all operations is  dollars, we print  on a new line.</p>
-
-<p><em>Query 1:</em> We start with  and .</p>
-
-<ol>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-<li>Append character <strong>''</strong> to  at a cost of  dollar, . </li>
-<li>Append substring  to  at no cost, . </li>
-</ol>
-
-<p>Because the total cost of all operations is  dollars, we print  on a new line.</p>
-
-<p><strong>Note</strong></p>
-
-<p>A substring of a string  is another string  that occurs "in"  <a href="https://en.wikipedia.org/wiki/Substring">(Wikipedia)</a>. For example, the substrings of the string "" are "", "" ,"", "", "", and "".</p></div></div></div>
+```

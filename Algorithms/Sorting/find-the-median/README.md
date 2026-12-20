@@ -2,39 +2,49 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Sorting  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>The median of a list of numbers is essentially its middle element after sorting.  The same number of elements occur after it as before.  Given a list of numbers with an odd number of elements, find the <a href="https://en.wikipedia.org/wiki/Median">median</a>?</p>
+The median of a list of numbers is essentially its middle element after sorting.  The same number of elements occur after it as before.  Given a list of numbers with an odd number of elements, find the [median](https://en.wikipedia.org/wiki/Median)?
 
-<p><strong>Example</strong> <br>
-   </p>
+**Example**   
+$arr = [5, 3, 1, 2, 4]$   
 
-<p>The sorted array .  The middle element and the median is .  </p>
+The sorted array $arr' = [1, 2, 3, 4, 5]$.  The middle element and the median is $3$.  
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the <em>findMedian</em> function in the editor below.  </p>
+Complete the *findMedian* function in the editor below.  
 
-<p>findMedian has the following parameter(s):  </p>
+findMedian has the following parameter(s):  
 
-<ul>
-<li><em>int arr[n]:</em> an unsorted array of integers  </li>
-</ul>
+- *int arr[n]:* an unsorted array of integers  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>int:</em> the median of the array</li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains the integer , the size of . <br>
-The second line contains  space-separated integers </p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>   </li>
-<li> is odd</li>
-<li>   </li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>7</span>
-<span>0 1 2 4 6 5 3</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>3</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>The sorted .  It's middle element is at .</p></div></div></div>
+- *int:* the median of the array
+
+**Input Format:**
+
+The first line contains the integer $n$, the size of $arr$.  
+The second line contains $n$ space-separated integers $arr[i]$
+
+**Constraints:**
+
+- $1 \le n \le 1000001$   
+- $n$ is odd
+- $-10000 \le arr[i] \le 10000$
+
+**Sample Input 0:**
+
+```
+7
+0 1 2 4 6 5 3
+```
+
+**Sample Output 0:**
+
+```
+3
+```

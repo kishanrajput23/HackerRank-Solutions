@@ -2,61 +2,61 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>Two cats and a mouse are at various positions on a line.  You will be given their starting positions.  Your task is to determine which cat will reach the mouse first, assuming the mouse does not move and the cats travel at equal speed.  If the cats arrive at the same time, the mouse will be allowed to move and it will escape while they fight.</p>
+Two cats and a mouse are at various positions on a line.  You will be given their starting positions.  Your task is to determine which cat will reach the mouse first, assuming the mouse does not move and the cats travel at equal speed.  If the cats arrive at the same time, the mouse will be allowed to move and it will escape while they fight.
 
-<p>You are given  queries in the form of , , and  representing the respective positions for cats  and , and for mouse . Complete the function  to return the appropriate answer to each query, which will be printed on a new line.</p>
+You are given $q$ queries in the form of $x$, $y$, and $z$ representing the respective positions for cats $A$ and $B$, and for mouse $C$. Complete the function $catAndMouse$ to return the appropriate answer to each query, which will be printed on a new line.
 
-<ul>
-<li>If cat  catches the mouse first, print <code>Cat A</code>.</li>
-<li>If cat  catches the mouse first, print <code>Cat B</code>.</li>
-<li>If both cats reach the mouse at the same time, print <code>Mouse C</code> as the two cats fight and mouse escapes.  </li>
-</ul>
+* If cat $A$ catches the mouse first, print ``Cat A``.
+* If cat $B$ catches the mouse first, print ``Cat B``.
+* If both cats reach the mouse at the same time, print ``Mouse C`` as the two cats fight and mouse escapes.  
 
-<p><strong>Example</strong>  </p>
+**Example**  
 
-<p> <br>
- <br>
-  </p>
+$x = 2$  
+$y = 5$  
+$z = 4$  
 
-<p>The cats are at positions  (Cat A) and  (Cat B), and the mouse is at position .  Cat B, at position  will arrive first since it is only  unit away while the other is  units away.  Return 'Cat B'.  </p>
+The cats are at positions $2$ (Cat A) and $5$ (Cat B), and the mouse is at position $4$.  Cat B, at position $5$ will arrive first since it is only $1$ unit away while the other is $2$ units away.  Return 'Cat B'.  
 
-<p><strong>Function Description</strong>  </p>
+**Function Description**  
 
-<p>Complete the <em>catAndMouse</em> function in the editor below.  </p>
+Complete the *catAndMouse* function in the editor below.  
 
-<p>catAndMouse has the following parameter(s):  </p>
+catAndMouse has the following parameter(s):  
 
-<ul>
-<li><em>int x</em>: Cat 's position  </li>
-<li><em>int y</em>: Cat 's position  </li>
-<li><em>int z</em>: Mouse 's position  </li>
-</ul>
+- *int x*: Cat $A$'s position  
+- *int y*: Cat $B$'s position  
+- *int z*: Mouse $C$'s position  
 
-<p><strong>Returns</strong>  </p>
+**Returns**  
 
-<ul>
-<li><em>string:</em>  Either 'Cat A', 'Cat B', or 'Mouse C'</li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>The first line contains a single integer, , denoting the number of queries. <br>
-Each of the  subsequent lines contains three space-separated integers describing the respective values of  (cat 's location),  (cat 's location), and  (mouse 's location).</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li>  </li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>2</span>
-<span>1 2 3</span>
-<span>1 3 2</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span></span><span>Cat B</span>
-<span>Mouse C</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p><em>Query 0:</em> The positions of the cats and mouse are shown below:
-<img src="https://s3.amazonaws.com/hr-challenge-images/0/1480434477-7418fccf34-cat.png" alt="image" title=""></p>
+- *string:*  Either 'Cat A', 'Cat B', or 'Mouse C'
 
-<p>Cat  will catch the mouse first, so we print <code>Cat B</code> on a new line.</p>
+**Input Format:**
 
-<p><em>Query 1</em>: In this query, cats  and  reach mouse  at the exact same time:
-<img src="https://s3.amazonaws.com/hr-challenge-images/0/1480434557-601bef86ba-cat1.png" alt="image" title=""></p>
+The first line contains a single integer, $q$, denoting the number of queries. 		
+Each of the $q$ subsequent lines contains three space-separated integers describing the respective values of $x$ (cat $A$'s location), $y$ (cat $B$'s location), and $z$ (mouse $C$'s location).
 
-<p>Because the mouse escapes, we print <code>Mouse C</code> on a new line.</p></div></div></div>
+**Constraints:**
+
+* $1 \le q \le 100$  
+* $1 \le x, y, z \le 100$
+
+**Sample Input 0:**
+
+```
+2
+1 2 3
+1 3 2
+```
+
+**Sample Output 0:**
+
+```
+Cat B
+Mouse C
+```

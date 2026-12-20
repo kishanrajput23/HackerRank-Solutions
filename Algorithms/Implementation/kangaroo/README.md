@@ -2,56 +2,68 @@
 
 **Domain:** Algorithms  
 **Subdomain:** Implementation  
-**Difficulty:** Easy  
+**Difficulty:** Easy
 
 **Problem Description:**
 
-<div class='challenge_problem_statement'><div class='msB challenge_problem_statement_body'><div class='hackdown-content'><p>You are choreographing a circus show with various animals. For one act, you are given two kangaroos on a number line ready to jump in the positive direction (i.e, toward positive infinity). </p>
+You are choreographing a circus show with various animals. For one act, you are given two kangaroos on a number line ready to jump in the positive direction (i.e, toward positive infinity). 
 
-<ul>
-<li>The first kangaroo starts at location  and moves at a rate of  meters per jump. </li>
-<li>The second kangaroo starts at location  and moves at a rate of  meters per jump.</li>
-</ul>
+- The first kangaroo starts at location $x1$ and moves at a rate of $v1$ meters per jump. 
+- The second kangaroo starts at location $x2$ and moves at a rate of $v2$ meters per jump.
 
-<p>You have to figure out a way to get both kangaroos at the same location at the same time  as part of the show.  If it is possible, return <code>YES</code>, otherwise return <code>NO</code>.  </p>
+You have to figure out a way to get both kangaroos at the same location at the same time  as part of the show.  If it is possible, return `YES`, otherwise return `NO`.  
 
-<p><strong>Example</strong> <br>
- <br>
- <br>
- <br>
-   </p>
+**Example**  
+$x1 = 2$   
+$v1 = 1$   
+$x2 = 1$   
+$v2 = 2$   
 
-<p>After one jump, they are both at , (, ), so the answer is <code>YES</code>.</p>
+After one jump, they are both at $x = 3$, ($x1 + v1 = 2 + 1$, $x2 + v2 = 1 + 2$), so the answer is `YES`.
 
-<p><strong>Function Description</strong></p>
+**Function Description**
 
-<p>Complete the function <em>kangaroo</em> in the editor below.    </p>
+Complete the function *kangaroo* in the editor below.    
 
-<p>kangaroo has the following parameter(s):  </p>
+kangaroo has the following parameter(s):  
 
-<ul>
-<li><em>int x1, int v1</em>: starting position and jump distance for kangaroo 1</li>
-<li><em>int x2, int v2</em>: starting position and jump distance for kangaroo 2   </li>
-</ul>
+- *int x1, int v1*: starting position and jump distance for kangaroo 1
+- *int x2, int v2*: starting position and jump distance for kangaroo 2   
 
-<p><strong>Returns</strong>   </p>
+**Returns**   
 
-<ul>
-<li><em>string:</em> either <code>YES</code> or <code>NO</code></li>
-</ul></div></div></div><div class='challenge_input_format'><div class='msB challenge_input_format_title'><p><strong>Input Format</strong></p></div><div class='msB challenge_input_format_body'><div class='hackdown-content'><p>A single line of four space-separated integers denoting the respective values of , , , and .</p></div></div></div><div class='challenge_constraints'><div class='msB challenge_constraints_title'><p><strong>Constraints</strong></p></div><div class='msB challenge_constraints_body'><div class='hackdown-content'><ul>
-<li>  </li>
-<li>  </li>
-<li>  </li>
-</ul></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 0</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>0 3 4 2</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 0</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>YES</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 0</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>The two kangaroos jump through the following sequence of locations:</p>
+- *string:* either `YES` or `NO`
 
-<p><img src="https://s3.amazonaws.com/hr-assets/0/1516005283-e74e76ff0c-kangaroo.png" alt="image" title=""></p>
+**Input Format:**
 
-<p>From the image, it is clear that the kangaroos meet at the same location (number  on the number line) after same number of jumps ( jumps), and we print <code>YES</code>.</p></div></div></div><div class='challenge_sample_input'><div class='msB challenge_sample_input_title'><p><strong>Sample Input 1</strong></p></div><div class='msB challenge_sample_input_body'><div class='hackdown-content'><div><pre><span></span><span>0 2 5 3</span>
-</pre></div>
-</div></div></div><div class='challenge_sample_output'><div class='msB challenge_sample_output_title'><p><strong>Sample Output 1</strong></p></div><div class='msB challenge_sample_output_body'><div class='hackdown-content'><div><pre><span>NO</span>
-</pre></div>
-</div></div></div><div class='challenge_explanation'><div class='msB challenge_explanation_title'><p><strong>Explanation 1</strong></p></div><div class='msB challenge_explanation_body'><div class='hackdown-content'><p>The second kangaroo has a starting location that is ahead (further to the right) of the first kangaroo's starting location (i.e., ). Because the second kangaroo moves at a faster rate (meaning ) <em>and</em> is already ahead of the first kangaroo, the first kangaroo will never be able to catch up. Thus, we print <em>NO</em>. </p></div></div></div>
+A single line of four space-separated integers denoting the respective values of $x1$, $v1$, $x2$, and $v2$.
+
+**Constraints:**
+
+- $0 \le x1 < x2 \le 10000$  
+- $1 \le v1 \le 10000$  
+- $1 \le v2 \le 10000$
+
+**Sample Input 0:**
+
+```
+0 3 4 2
+```
+
+**Sample Output 0:**
+
+```
+YES
+```
+
+**Sample Input 1:**
+
+```
+0 2 5 3
+```
+
+**Sample Output 1:**
+
+```
+NO
+```
