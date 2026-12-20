@@ -8,7 +8,12 @@
   <a href="https://www.hackerrank.com/kishan_rai99693">
     <img src="https://img.shields.io/badge/Platform-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Automation-CodeHub%20Sync-success?style=for-the-badge" alt="Automation" />
 </p>
 
@@ -33,41 +38,44 @@ Every solution is **automatically committed** using my Chrome extension **CodeHu
 
 ## 📂 Repository Structure
 
-Problems are organized based on their **primary programming domain**.
+Problems are organized by HackerRank **domain → subdomain → challenge**. Every accepted solution is kept as a separate numbered file (`_1`, `_2`, …), so a new approach or language never overwrites an earlier one.
 
 ```text
 Algorithms/
 │
 ├── Warmup/
-│   ├── Solve Me First/
+│   ├── solve-me-first/
 │   │   ├── README.md
-│   │   └── solution.cpp
+│   │   └── solve-me-first_1.cpp
 │   │
-│   └── Simple Array Sum/
+│   └── time-conversion/
 │       ├── README.md
-│       └── solution.cpp
+│       ├── time-conversion_1.cpp
+│       └── time-conversion_2.cpp
 │
 ├── Implementation/
-│   ├── Grading Students/
-│   │   ├── README.md
-│   │   └── solution.cpp
+│   └── sock-merchant/
 │
-├── Strings/
-│   ├── Pangrams/
-│   │   ├── README.md
-│   │   └── solution.cpp
-│
-└── Sorting/
-    ├── Bubble Sort/
-    │   ├── README.md
-    │   └── solution.cpp
+└── Strings/
+    └── pangrams/
+
+CPP/
+└── Other_Concepts/
+    └── preprocessor-solution/
+
+Linux_Shell/
+└── Bash/
+    └── bash-tutorials---getting-started-with-conditionals/
 ```
+
+> `10 Days of JavaScript/`, `30 days of Code/`, `30 Days of Code (CPP)/`, `30 Days of Code (Java)/`, `Java/`, `Python/` and `SQL/` hold earlier solutions added before CodeHub Sync.
 
 Each problem directory contains:
 
-- 📄 Problem description
+- 📄 Problem description, input/output format and constraints
+- 🧪 Sample input/output
 - 💻 Accepted solution
-- 🏷️ Problem metadata
+- 🏷️ Problem metadata (domain, subdomain, difficulty)
 
 ---
 
@@ -85,16 +93,17 @@ CodeHub Sync Chrome Extension
             ▼
 Extracts:
 • Challenge Title
-• Description
+• Description & Constraints
+• Sample Input/Output
 • Difficulty
-• Domain
+• Domain & Subdomain
 • Accepted Code
             │
             ▼
 Creates Folder Structure
             │
             ▼
-Commits & Pushes to GitHub
+One Commit per Accepted Solution
 ```
 
 No manual uploads required.
@@ -115,9 +124,9 @@ No manual uploads required.
 
 - ✅ Automatic GitHub synchronization
 - ✅ Organized domain-wise repository
-- ✅ Problem description included
+- ✅ Every distinct solution kept — nothing is overwritten
+- ✅ Problem description with math, constraints and samples
 - ✅ Accepted solutions only
-- ✅ Clean folder hierarchy
 - ✅ Continuous updates
 
 ---
